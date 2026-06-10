@@ -1,14 +1,14 @@
-# 📊 Sales Performance Dashboard
+# 📊 Sales Performance Dashboard | SQL + Excel + Power BI
 
 ## 🚀 Project Overview
 
-This project presents an interactive Sales Performance Dashboard built using SQL, Excel, and Power BI.
+This project focuses on analyzing Superstore sales data using SQL, Excel, and Power BI to uncover business insights and build an interactive dashboard.
 
-The dashboard analyzes sales, profit, customers, regional performance, category-wise profitability, and discount trends to support data-driven business decisions.
+The objective was to perform data analysis, identify sales and profit trends, evaluate customer performance, and create a dashboard that supports data-driven decision-making.
 
 ---
 
-## 🛠️ Tools Used
+## 🛠️ Tools & Technologies
 
 - SQL
 - Microsoft Excel
@@ -16,70 +16,92 @@ The dashboard analyzes sales, profit, customers, regional performance, category-
 
 ---
 
-## 📈 KPIs
+## 📂 Project Workflow
 
-- Total Sales: 2.30M
-- Total Profit: 286.40K
-- Total Customers: 793
-- Profit Margin: 12.47%
+### 1️⃣ Data Analysis using SQL
+Performed SQL queries to analyze:
 
----
-
-## 📊 Dashboard Features
-
-### Sales Analysis
+- Total Sales Analysis
 - Sales by Region
+- Profit by Category
+- Sales by Segment
+
+### 2️⃣ Data Analysis using Excel
+Used Excel for:
+
+- Data Cleaning
+- Pivot Tables
+- Monthly Sales Analysis
+- Sales Charts & Visualizations
+
+### 3️⃣ Dashboard Development in Power BI
+Created an interactive dashboard containing:
+
+- Total Sales KPI
+- Total Profit KPI
+- Total Customers KPI
+- Profit Margin KPI
+- Sales by Region
+- Profit by Category
 - Monthly Sales Trend
 - Top 10 Customers by Sales
-
-### Profit Analysis
-- Profit by Category
-- Profit Margin Tracking
-
-### Discount Analysis
-- Discount Distribution Analysis
-
-### Interactive Filters
-- Region Slicer
-- Category Slicer
-- Segment Slicer
+- Discount Distribution
+- Interactive Slicers (Region, Category, Segment)
 
 ---
 
-## 🔍 Key Business Insights
+## 📈 Key Insights
 
-- West region generated the highest sales.
-- Technology category generated the highest profit.
-- Sales peaked during Q4.
-- Top customers contributed significantly to total revenue.
+✅ West Region generated the highest sales.
+
+✅ Technology category produced the highest profit.
+
+✅ Sales peaked during Q4 months.
+
+✅ A small group of customers contributed significantly to overall sales.
 
 ---
 
-## 🖼️ Dashboard Preview
+## 📷 Project Screenshots
 
-Upload your dashboard screenshot and replace the file name below.
-
+### Power BI Dashboard
 ![Dashboard Preview](dashboard-preview.png.png)
 
+### SQL Query
+![SQL Query](SQL_Query.png.png)
+
+### SQL Output
+![SQL Output](SQL_Output.png.png)
+
+### SQL Query & Output
+![SQL Query and Output](SQL_Query_and_Output.png.png)
+
+### Excel Pivot Table
+![Excel Pivot Table](excel_pivot_table.png.png)
+
+### Excel Charts Dashboard
+![Excel Charts](excel_charts_dashboard.png.png)
+
+### Monthly Sales Pivot Analysis
+![Monthly Sales Pivot](excel_monthly_sales_pivot.png.png)
+
 ---
 
-## 📂 Project Files
+## 🎯 Business Impact
 
-- Power BI Dashboard (.pbix)
-- SQL Queries (.sql)
-- Dashboard Screenshots
-- Project Report
+This dashboard helps businesses:
 
----
-
-## 🎯 Outcome
-
-Built an interactive Business Intelligence dashboard for monitoring sales performance, identifying profitable segments, and supporting business decision-making.
+- Monitor sales performance
+- Track profitability
+- Identify high-performing regions
+- Analyze customer contributions
+- Support strategic business decisions
 
 ---
 
 ## 👩‍💻 Author
 
-Ananya Rawat
+**Ananya Rawat**
 
 Aspiring Data Analyst | SQL | Excel | Power BI
+
