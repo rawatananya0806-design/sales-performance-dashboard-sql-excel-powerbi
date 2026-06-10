@@ -1,41 +1,78 @@
-# 📊 Sales Performance Dashboard | SQL + Excel + Power BI
+# 📊 Sales Performance Dashboard | SQL • Excel • Power BI
 
 ## 🚀 Project Overview
 
-This project focuses on analyzing Superstore sales data using SQL, Excel, and Power BI to uncover business insights and build an interactive dashboard.
+This project focuses on analyzing Superstore sales data using SQL, Excel, and Power BI to generate meaningful business insights and create an interactive Sales Performance Dashboard.
 
-The objective was to perform data analysis, identify sales and profit trends, evaluate customer performance, and create a dashboard that supports data-driven decision-making.
+The project covers the complete analytics workflow, including data analysis, KPI tracking, trend identification, customer analysis, and dashboard development for business decision-making.
 
 ---
 
-## 🛠️ Tools & Technologies
+# 🛠️ Tools & Technologies
 
 - SQL
 - Microsoft Excel
-- Power BI
+- Microsoft Power BI
 
 ---
 
-## 📂 Project Workflow
+# 📂 Project Workflow
 
-### 1️⃣ Data Analysis using SQL
-Performed SQL queries to analyze:
+## 1️⃣ SQL Analysis
+
+SQL was used to perform business analysis and answer key questions related to sales performance.
+
+### Analysis Performed
 
 - Total Sales Analysis
 - Sales by Region
 - Profit by Category
 - Sales by Segment
 
-### 2️⃣ Data Analysis using Excel
-Used Excel for:
+### SQL Screenshots
+
+#### SQL Query
+![SQL Query](SQL_Query.png.png)
+
+#### SQL Output
+![SQL Output](SQL_Output.png.png)
+
+#### SQL Query & Output
+![SQL Query and Output](SQL_Query_and_Output.png.png)
+
+---
+
+## 2️⃣ Excel Analysis
+
+Excel was used for data preparation, pivot table analysis, and visualization.
+
+### Activities Performed
 
 - Data Cleaning
-- Pivot Tables
+- Pivot Table Creation
 - Monthly Sales Analysis
-- Sales Charts & Visualizations
+- Sales Trend Analysis
+- Business Reporting
+- Chart Creation
 
-### 3️⃣ Dashboard Development in Power BI
-Created an interactive dashboard containing:
+### Excel Screenshots
+
+#### Pivot Table Analysis
+![Excel Pivot Table](excel_pivot_table.png.png)
+
+#### Excel Charts Dashboard
+![Excel Charts Dashboard](excel_charts_dashboard.png.png)
+
+#### Monthly Sales Pivot Analysis
+![Monthly Sales Pivot](excel_monthly_sales_pivot.png.png)
+
+---
+
+## 3️⃣ Power BI Dashboard
+
+An interactive dashboard was developed in Power BI to visualize business performance.
+
+### Dashboard Features
 
 - Total Sales KPI
 - Total Profit KPI
@@ -46,62 +83,82 @@ Created an interactive dashboard containing:
 - Monthly Sales Trend
 - Top 10 Customers by Sales
 - Discount Distribution
-- Interactive Slicers (Region, Category, Segment)
+- Interactive Slicers
+  - Region
+  - Category
+  - Segment
+
+### Dashboard Preview
+
+![Dashboard Preview](dashboard-preview.png.png)
 
 ---
 
-## 📈 Key Insights
+# 📈 Key Business Insights
 
 ✅ West Region generated the highest sales.
 
-✅ Technology category produced the highest profit.
+✅ Technology category generated the highest profit.
 
-✅ Sales peaked during Q4 months.
+✅ Sales showed significant growth during Q4 months.
 
-✅ A small group of customers contributed significantly to overall sales.
+✅ A small group of customers contributed a large portion of total sales.
 
----
-
-## 📷 Project Screenshots
-
-### Power BI Dashboard
-![Dashboard Preview](dashboard-preview.png.png)
-
-### SQL Query
-![SQL Query](SQL_Query.png.png)
-
-### SQL Output
-![SQL Output](SQL_Output.png.png)
-
-### SQL Query & Output
-![SQL Query and Output](SQL_Query_and_Output.png.png)
-
-### Excel Pivot Table
-![Excel Pivot Table](excel_pivot_table.png.png)
-
-### Excel Charts Dashboard
-![Excel Charts](excel_charts_dashboard.png.png)
-
-### Monthly Sales Pivot Analysis
-![Monthly Sales Pivot](excel_monthly_sales_pivot.png.png)
+✅ Discount distribution highlights varying discount strategies across transactions.
 
 ---
 
-## 🎯 Business Impact
+# 📊 Key Performance Indicators (KPIs)
 
-This dashboard helps businesses:
+| KPI | Value |
+|------|------|
+| Total Sales | 2.30M |
+| Total Profit | 286.40K |
+| Total Customers | 793 |
+| Profit Margin | 12.47% |
+
+---
+
+# 🎯 Business Impact
+
+This dashboard helps organizations to:
 
 - Monitor sales performance
 - Track profitability
-- Identify high-performing regions
-- Analyze customer contributions
-- Support strategic business decisions
+- Identify top-performing regions
+- Understand customer contribution
+- Analyze discount impact
+- Support data-driven decision-making
 
 ---
 
-## 👩‍💻 Author
+# 📁 Project Files
 
-**Ananya Rawat**
+- Sales_Performance_Dashboard.pbix
+- SQL_Query.png
+- SQL_Output.png
+- SQL_Query_and_Output.png
+- excel_pivot_table.png
+- excel_charts_dashboard.png
+- excel_monthly_sales_pivot.png
+- dashboard-preview.png
 
-Aspiring Data Analyst | SQL | Excel | Power BI
+---
+
+# 👩‍💻 Author
+
+### Ananya Rawat
+
+Aspiring Data Analyst
+
+Skills:
+- SQL
+- Excel
+- Power BI
+- Data Visualization
+- Business Analytics
+- Dashboard Development
+
+---
+⭐ If you found this project useful, feel free to explore and provide feedback.
 
