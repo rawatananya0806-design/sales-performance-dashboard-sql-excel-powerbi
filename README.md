@@ -59,7 +59,7 @@ The dashboard analyzes sales, profit, customers, regional performance, category-
 
 Upload your dashboard screenshot and replace the file name below.
 
-![Dashboard](dashboard.png)
+![Dashboard Preview](dashboard-preview.png.png)
 
 ---
 
